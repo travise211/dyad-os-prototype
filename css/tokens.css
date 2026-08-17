@@ -1,0 +1,15 @@
+/* DYAD OS — design tokens
+   Palette lifted from dyadbeverages.com dark mode. Single source of truth. */
+:root{
+  /* surfaces */
+  --bg:#070E1A; --surface:#0C1524; --lift:#0F1A2E; --lift2:#111C32;
+  /* type */
+  --text:#FFFFFF; --muted:#C4C9D6; --dim:#8B95AB;
+  /* brand */
+  --accent:#00B4FF; --accent-hi:#3FC5FF; --accent-dim:#0B6E9E;
+  --ember:#FF6B35; --gold:#F5C542;
+  /* semantic */
+  --good:#34D399; --warn:#F5C542; --bad:#FF6B35;
+  /* structure */
+  --border:#17253D; --border-hi:#26395C; --r:10px;
+}
